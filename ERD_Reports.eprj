@@ -1,5 +1,5 @@
 PROJECT
-{"ModelName":"ERD_Reports","FileDirectory":"C:\\AAA\\ERD Projects\\Hansie\\ERD_Reports_Cloned_2","AllowRelations":true,"AllowVertualRelations":true,"KeepColumnsUnique":false,"LockCanvasOnEditing":false,"GitUsername":"H4sIAAAAAAAAClLKSMwrzkwtS8wrLilKTCxJzVMCAAAA//8DAN7SMV8TAAAA","GitPassword":"H4sIAAAAAAAAClJKzyzJKE2KL0gsiTc0dHQK93E3dTTwDQ9xDksyrio0C86N90srdTINNzUNNXS2dCtIK033MY5KKS4oKymPcPIN90+PNA2viIw0dcozSTF39zUzCXf0y0z1NLQw8ApQAgAAAP//AwCq0F+dXwAAAA==","HasModelChanged":false,"Changes":{}}
+{"ModelName":"ERD_Reports","FileDirectory":"C:\\AAA\\ERD Projects\\Hansie\\ERD_Reports_Clone","AllowRelations":true,"AllowVertualRelations":true,"KeepColumnsUnique":false,"LockCanvasOnEditing":false,"GitUsername":"H4sIAAAAAAAAClLKSMwrzkwtS8wrLilKTCxJzVMCAAAA//8DAN7SMV8TAAAA","GitPassword":"H4sIAAAAAAAAClJKzyzJKE2KL0gsiTc0dHQK93E3dTTwDQ9xDksyrio0C86N90srdTINNzUNNXS2dCtIK033MY5KKS4oKymPcPIN90+PNA2viIw0dcozSTF39zUzCXf0y0z1NLQw8ApQAgAAAP//AwCq0F+dXwAAAA==","HasModelChanged":false,"Changes":{}}
 
 DATABASE
-{"DatabaseType":1,"ServerName":".\\SQLEXP","PortName":null,"DatabaseName":"Sonja1","UserName":"sa","Password":"H4sIAAAAAAAAClJycMrJz83Oz88xVAIAAAD//wMAuizB0gwAAAA=","TrustedConnection":false,"SSLMode":false,"IsEncrypted":true,"HasModelChanged":false,"Changes":{}}
+{"DatabaseType":1,"ServerName":".\\SQLEXP","PortName":null,"DatabaseName":"ViSo_Reports","UserName":"sa","Password":"H4sIAAAAAAAAClJycMrJz83Oz88xVAIAAAD//wMAuizB0gwAAAA=","TrustedConnection":false,"SSLMode":false,"IsEncrypted":true,"HasModelChanged":false,"Changes":{}}
